@@ -10,8 +10,9 @@
     "skipLibCheck": true,
     "baseUrl": ".",
     "paths": {
-      "@page-objects/*": ["src/page-objects/*"],
-      "@constants/*": ["src/constants/*"]
+      "@page-objects/*": ["src/ui/page-objects/*"],
+      "@constants/*": ["src/ui/constants/*"],
+      "@api/*": ["src/api/*"]
     },
     "resolveJsonModule": true
   },
