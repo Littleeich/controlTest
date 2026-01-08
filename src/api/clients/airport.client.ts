@@ -1,5 +1,5 @@
-import { ENDPOINTS } from "@api/constants/enpdoints";
-import { APIRequestContext, expect } from "@playwright/test";
+import { ENDPOINTS } from '@api/constants/enpdoints';
+import { APIRequestContext, expect } from '@playwright/test';
 
 export class AirportGapClient {
   constructor(private request: APIRequestContext) {}
