@@ -3,7 +3,11 @@
   "version": "1.0.0",
   "description": "home assignment",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test:ui": "npx playwright test tests/ui",
+    "test:ui:debug": "npx playwright test tests/ui --debug",
+    "test:api": "npx playwright test tests/api --project=webkit"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
