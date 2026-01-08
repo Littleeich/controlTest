@@ -1,4 +1,4 @@
 export const ENDPOINTS = {
-  AIRPORTS: "/api/airports",
-  DISTANCE: "/api/airports/distance",
+  AIRPORTS: '/api/airports',
+  DISTANCE: '/api/airports/distance',
 };

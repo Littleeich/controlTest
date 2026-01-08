@@ -1,6 +1,6 @@
-import { Page, Locator, expect } from "@playwright/test";
-import { User } from "@constants/users";
-import { URLS } from "@constants/urls";
+import { Page, Locator, expect } from '@playwright/test';
+import { User } from '@constants/users';
+import { URLS } from '@constants/urls';
 
 export class LoginPage {
   readonly page: Page;

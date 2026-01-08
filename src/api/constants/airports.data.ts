@@ -1,5 +1,1 @@
-export const MAIN_AIRPORTS = [
-  "Akureyri Airport",
-  "St. Anthony Airport",
-  "CFB Bagotville",
-];
+export const MAIN_AIRPORTS = ['Akureyri Airport', 'St. Anthony Airport', 'CFB Bagotville'];
